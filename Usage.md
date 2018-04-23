@@ -1,6 +1,6 @@
 NScrapy currently support extract simple text elements from html
 An easy Useage as below
-using NScrapy.Infra;
+`using NScrapy.Infra;
 using NScrapy.Infra.Attributes.SpiderAttributes;
 
 namespace NScrapy.Project
@@ -51,3 +51,4 @@ namespace NScrapy.Project
             Console.WriteLine($"{title} {firm} {salary}");
         }
     }
+`
