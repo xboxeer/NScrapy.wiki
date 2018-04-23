@@ -6,4 +6,4 @@ The idea of NScrapy comes from the famous python spider Scrapy, NScrapy is curre
 * 1. 3.Item Pipe line function so that we can easily store the inforamtion crawled by your spider
 * 1. 4.Add MessageQueue middleware to support distributed spider
 * 1. 5.Ajax Crawl support
-* 1. 6.Others item TBD
+* 1. 6.Other items TBD
