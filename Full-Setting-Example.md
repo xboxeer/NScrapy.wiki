@@ -1,13 +1,12 @@
-`{
-  "AppSettings": {
-    "Scheduler": {
-      "SchedulerType": "NScrapy.Scheduler.RedisExt.RedisScheduler"
-    },
-    "Scheduler.RedisExt": {
-      "RedisServer": "127.0.0.1",
-      "RedisPort": "6379"
-    },
-
+    {
+     "AppSettings": {
+      "Scheduler": {
+        "SchedulerType": "NScrapy.Scheduler.RedisExt.RedisScheduler"
+      },
+      "Scheduler.RedisExt": {
+        "RedisServer": "127.0.0.1",
+        "RedisPort": "6379"
+      },
     "DownloaderMiddlewares": [
       {
         "Middleware": "NScrapy.Downloader.Middleware.HttpUserAgentPoolMiddleware"
@@ -38,6 +37,5 @@
         "User-Agent": "Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 5.1; TencentTraveler 4.0)"
       }
     ]
-  }
-}
-`
+    }
+    }
