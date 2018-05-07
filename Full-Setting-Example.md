@@ -1,11 +1,13 @@
     {
      "AppSettings": {
       "Scheduler": {
-        "SchedulerType": "NScrapy.Scheduler.RedisExt.RedisScheduler"
+      "SchedulerType": "NScrapy.Scheduler.RedisExt.RedisScheduler"
       },
       "Scheduler.RedisExt": {
-        "RedisServer": "127.0.0.1",
-        "RedisPort": "6379"
+        "RedisServer": "192.168.0.107",
+        "RedisPort": "6379",
+        "ReceiverQueue": "NScrapy.Downloader",
+        "ResponseTopic": "NScrapy.ResponseTopic"
       },
     "DownloaderMiddlewares": [
       {
